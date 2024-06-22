@@ -56,16 +56,6 @@ Tokens score 0-100. Agent mode executes above threshold (default 80).
 --auto-refresh <sec>     Scan interval (0 = manual)
 ```
 
-## Project Structure
-```
-src/
-  ├── backtest/          Historical replay engine
-  ├── cli/               Interactive commands
-  ├── executor/          Trade execution
-  ├── market/            DexScreener integration
-  ├── risk/              Filters & circuit breakers
-  └── strategy/          Trading strategies
-```
 
 ## Risk Engine
 Six-layer filter system:
@@ -75,10 +65,3 @@ Six-layer filter system:
 4. Token blacklist
 5. Manual approval for large trades
 6. Rate limiting (wallet/RPC)
-
-## Ethics
-- MEV-protected RPCs only (Helius Shield, QuickNode, Jito)
-- No front-running or sandwich attacks
-- Research and education focused
-- Operator accountability via audit logs
-- Risk acknowledgment required on first use
