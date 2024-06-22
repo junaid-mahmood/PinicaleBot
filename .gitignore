@@ -1,0 +1,8 @@
+node_modules
+dist
+.claude
+.env
+.DS_Store
+*.sqlite
+coverage
+reports/*.tmp.json

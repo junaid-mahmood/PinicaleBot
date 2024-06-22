@@ -1,0 +1,33 @@
+{
+  "defaultRpc": "helius-protected",
+  "rpc": [
+    {
+      "name": "helius-protected",
+      "url": "https://rpc.helius.xyz/?api-key=REPLACE_ME",
+      "mevProtected": true,
+      "rateLimitPerMinute": 90
+    },
+    {
+      "name": "quicknode-shield",
+      "url": "https://solana-mainnet.rpc-protected.quicknode.com/REPLACE_ME",
+      "mevProtected": true,
+      "rateLimitPerMinute": 120
+    }
+  ],
+  "risk": {
+    "maxOrderSizeSol": 50,
+    "minLiquidityUsd": 250000,
+    "circuitBreakerPct": 3,
+    "circuitBreakerWindowSec": 15,
+    "rateLimitPerWallet": 10,
+    "blacklistedTokens": [],
+    "requireManualApprovalAboveUsd": 10000
+  },
+  "storage": {
+    "sqlitePath": "data/solsniper.db"
+  },
+  "telemetry": {
+    "enabled": false,
+    "prometheusPort": 9464
+  }
+}

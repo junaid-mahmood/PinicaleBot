@@ -1,0 +1,51 @@
+{
+  "name": "token-sniper",
+  "version": "0.1.0",
+  "description": "Token Discovery and Token Sniper on Solana Chain with real-time DexScreener integration.",
+  "type": "module",
+  "main": "dist/index.js",
+  "author": "Token Sniper Contributors",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "ts-node --esm --watch src/index.ts",
+    "precli": "npm run build",
+    "cli": "node dist/cli/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "prebacktest:smoke": "npm run build",
+    "backtest:smoke": "node dist/cli/index.js backtest simple-momentum --from 2023-01-01 --to 2023-01-31 --ci-smoke",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "solana",
+    "trading",
+    "backtesting",
+    "mev-protected",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^2.0.0",
+    "better-sqlite3": "^12.4.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "dotenv": "^17.2.3",
+    "inquirer": "^12.11.0",
+    "pino": "^10.1.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^24.10.0",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  }
+}
